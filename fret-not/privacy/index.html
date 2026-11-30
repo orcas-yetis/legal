@@ -28,7 +28,8 @@
   <h2>The short version</h2>
   <ul>
     <li>The app uses your microphone to work out the pitch of your instrument. The sound is processed on your device. It is never saved or sent anywhere.</li>
-    <li>There are no accounts. We do not add our own usage analytics or crash reporting.</li>
+    <li>There are no accounts, and we do not add usage analytics.</li>
+    <li>The app sends crash reports through Google's Firebase Crashlytics, so we can find and fix bugs. They never include audio.</li>
     <li>The app is free and shows a banner ad from Google AdMob. To show ads, Google collects information from your device, including its advertising ID and IP address.</li>
     <li>We do not ask for your name, email address, precise location, contacts, photos or files.</li>
   </ul>
@@ -37,6 +38,18 @@
   <p>The app needs microphone access to tune your instrument. It listens only while the tuner is visible on your screen. Short pieces of sound are held in your device's memory just long enough to measure their pitch, and are then overwritten or discarded.</p>
   <p>The app does not record, save or upload audio, and it does not pass audio to us or to the advertising service. Because the microphone picks up any sound nearby, this applies to voices and other sounds as much as to your instrument.</p>
   <p>You can remove microphone access at any time in your device's settings. The tuner cannot work without it.</p>
+
+  <h2>Crash reports</h2>
+  <p>If the app crashes, it sends a technical report so we can find out what went wrong and fix it. This usually happens right away or the next time the app is opened with a network connection. We use these reports only to keep the app working and to improve it. We do not use them for advertising or profiling.</p>
+  <p>Crash reports are processed on our behalf by Google, using Firebase Crashlytics. Crashlytics and the Firebase components it relies on collect:</p>
+  <ul>
+    <li><strong>what went wrong:</strong> a technical trace of what the app was doing, the type of error and its message, and the time;</li>
+    <li><strong>the app and device:</strong> the app's name and version, the Android version, the device's manufacturer and model, and the device's state, such as memory, disk space, screen rotation, whether the app was in the background and whether the device appears to be rooted;</li>
+    <li><strong>app sessions:</strong> technical information, such as when the app came to the screen and the type of network connection, used to measure how often the app runs without crashing;</li>
+    <li><strong>identifiers:</strong> random identifiers for the installation of the app and for a session. They let us count how many installations a problem affects. We do not link them to your name or any account.</li>
+  </ul>
+  <p>We do not add your audio, your name or your contact details to crash reports. According to <a href="https://firebase.google.com/support/privacy">Google's Firebase privacy information</a>, Crashlytics keeps crash traces and their associated identifiers for 90 days before starting to remove them from its live and backup systems. The data is encrypted while it is sent and may be processed wherever Google or its service providers have facilities.</p>
+  <p>Where data protection law requires a legal ground, we rely on our legitimate interest in keeping the app working. You can object by contacting us. Uninstalling the app stops any further reports.</p>
 
   <h2>Advertising</h2>
   <p>Ads are provided by Google AdMob, using the Google Mobile Ads SDK. According to <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's description of that SDK</a>, it automatically collects and shares the following for advertising, analytics and fraud prevention:</p>
@@ -59,12 +72,12 @@
   <p>Where consent is required, we rely on it to use advertising identifiers and information on your device, and you can withdraw it at any time. Withdrawing it does not affect what happened before. Where the law allows, other processing needed to show ads, measure them and prevent fraud relies on our legitimate interest, and Google's, in funding a free app and keeping its advertising secure. Google may process data in countries outside your own, with the safeguards described in its privacy policy.</p>
 
   <h2>What the app stores</h2>
-  <p>The tuner itself saves no audio, history or settings. The advertising and consent software saves information on your device, such as your consent choices. You can delete what is stored on your device by clearing the app's data or uninstalling it. This does not delete information Google has already received.</p>
+  <p>The tuner itself saves no audio, history or settings. The advertising and consent software saves information on your device, such as your consent choices. The crash reporting software saves its identifiers and any reports waiting to be sent. You can delete what is stored on your device by clearing the app's data or uninstalling it. This does not delete information Google has already received.</p>
 
   <h2>Permissions</h2>
   <ul>
     <li><strong>Microphone:</strong> to hear your instrument.</li>
-    <li><strong>Network access:</strong> to ask about consent and to load ads. The tuning itself works offline.</li>
+    <li><strong>Network access:</strong> to ask about consent, to load ads and to send crash reports. The tuning itself works offline.</li>
     <li><strong>Permissions added by the advertising software:</strong> access to the advertising ID and Android's advertising services, and technical permissions it uses to run, such as keeping the device awake for a short task.</li>
   </ul>
 
